@@ -63,8 +63,9 @@ Les combats se produisent lorsqu’un joueur passe par une case monstre ou avanc
 Vous incarnez l’un des quatre courageux héros. Chaque joueur a un avatar unique pour le représenter sur le plateau:
 - Deux pirates,
 - Un perroquet,
-- Un aventurier.
-
+- Un aventurier,
+- Un crocodile,
+- Un pirate squelette.
 
 ### 4.2 Monstres
 
