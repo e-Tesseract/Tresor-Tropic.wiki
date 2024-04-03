@@ -1,5 +1,8 @@
 # Wiki du Jeu “Tresor Tropic”
 
+
+Trailer du jeu: https://www.youtube.com/watch?v=FG5yCV8PVt0
+
 ## Table des matières
 
 0. [Guide d'Installation et Lancement Rapide](#guide-d'Installation-et-lancement-rapide)
