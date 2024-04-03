@@ -82,12 +82,10 @@ Les joueurs commencent case 1.
 
 Des cases spéciales sont présentes sur le plateau:
 
-1.  Cases Echelles
--- Vous feront soit avancer soit reculer
+1.  Cases Echelles: Vous feront soit avancer soit reculer
 3.  Cases Monstres
 4.  Cases Joueurs (si joueur présent)
-5.  Cases spéciales
--- Permettent de une carte spéciale parmi 3 cartes: Rejouer, Echanger de position avec un joueur, ou bien Faire reculer un joueur
+5.  Cases spéciales: Permettent de une carte spéciale parmi 3 cartes: Rejouer, Echanger de position avec un joueur, ou bien Faire reculer un joueur
 
 ## 7. Gagner et Perdre
 
