@@ -23,7 +23,7 @@
 
 
 Commencez par télécharger le projet depuis le Git:
-http://extra.univ-littoral.fr/gitlab/capon.hugo/tresor-tropic.git
+https://github.com/e-Tesseract/Tresor-Tropic
 
 
 Bibliothèques nécessaires:
@@ -100,11 +100,10 @@ Quatre avatars sont sélectionnables et vous pouvez jouer de 1 à 4 joueurs.
 
 ## 9. Développement et Réalisation
 
-Le jeu a été développé par Hugo Capon.  
-1. Langage et librairies:
+Le jeu a été développé par Hugo Capon, Brian Dupuis et Léo Noel.  
+1. (Quelques) langage et librairies utilisés:
 	- Python
 	- Pygame
-	- random
 	- json
 	- subprocess
 
