@@ -1,7 +1,7 @@
 # Wiki du Jeu “Tresor Tropic”
 
 
-Trailer du jeu: https://www.youtube.com/watch?v=FG5yCV8PVt0
+Trailer du jeu :  https://www.youtube.com/watch?v=FG5yCV8PVt0
 
 ## Table des matières
 
